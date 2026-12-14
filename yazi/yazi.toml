@@ -1,0 +1,12 @@
+[mgr]
+# Give more space to the preview pane (parent : current : preview)
+ratio = [1, 3, 4]
+
+[preview]
+# Make image previews much larger (default is only 600x900)
+max_width  = 1600
+max_height = 1800
+
+# Optional quality improvements
+image_quality = 85
+image_filter  = "lanczos3"
