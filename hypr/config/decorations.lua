@@ -36,10 +36,10 @@ hl.config({
         dim_special = 0.3,
         rounding = 10,
         active_opacity = 0.90,
-        inactive_opacity = 0.80,
+        inactive_opacity = 0.70,
         fullscreen_opacity = 1,
         blur = {
-            size = 3,
+            size = 6,
             passes = 2,
             special = true,
         },
